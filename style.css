@@ -1,0 +1,433 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    background-color: #f3e9e359;
+    color: #eeeef0;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    height: 70px;
+    width: 100%;
+
+    background: #42a9a9b8;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 30px;
+
+    border-bottom: 1px solid #82D4D4;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img{
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #060606f8;
+    white-space: nowrap;
+    margin: 0;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    gap: 8px;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.menu a {
+    color: #feffff;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+
+    padding: 8px 9px;
+
+    border-radius: 40px;
+
+    white-space: nowrap;
+}
+
+.menu a:hover {
+    color: #131212;
+    background: #44bbbbc2;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    padding: 40px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: #39cbcbc2;
+}
+
+.hero p {
+    color: #1B1B1D;
+
+    max-width: 700px;
+
+    line-height: 1.6;
+
+    margin: 0 auto;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(240px, 300px));
+
+    justify-content: center;
+
+    gap: 20px;
+
+    padding: 0 40px 40px;
+
+    margin-bottom: 20px;
+}
+
+.card {
+    position: relative;
+
+    background: #82D4D4;
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    box-shadow:
+        0 0 15px rgba(27, 27, 29, 0.12),
+        0 0 35px rgba(89, 165, 165, 0.15);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 0 20px rgba(27, 27, 29, 0.20),
+        0 0 50px rgba(89, 165, 165, 0.25);
+}
+
+
+/* =========================
+   EFEITO DA BORDA DO CARD
+========================= */
+
+.card::before {
+    content: "";
+
+    position: absolute;
+
+    width: 250%;
+    height: 250%;
+
+    top: -75%;
+    left: -75%;
+
+    background: conic-gradient(
+        #59A5A5,
+        #82D4D4,
+        #EAeded,
+        #59A5A5,
+        #82D4D4
+    );
+
+    animation: spinBorder 2.5s linear infinite;
+
+    z-index: -2;
+}
+
+.card::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 3px;
+
+    background: #82D4D4;
+
+    border-radius: 15px;
+
+    z-index: -1;
+}
+
+@keyframes spinBorder {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+.card h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.card h2.titulo-destaque {
+    color: #fdffff;
+}
+
+
+/* =========================
+   MAPA
+========================= */
+
+.map-section {
+    padding: 38px 40px 40px;
+    margin-top: 80px;
+    margin-bottom: 20px;
+}
+
+.map-container {
+    position: relative;
+
+    background: #82D4D4;
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    box-shadow:
+        0 0 15px rgba(27, 27, 29, 0.12),
+        0 0 35px rgba(89, 165, 165, 0.15);
+}
+
+
+/* =========================
+   EFEITO DA BORDA DO MAPA
+========================= */
+
+.map-container::before {
+    content: "";
+
+    position: absolute;
+
+    width: 250%;
+    height: 250%;
+
+    top: -75%;
+    left: -75%;
+
+    background: conic-gradient(
+        #59A5A5,
+        #82D4D4,
+        #EAeded,
+        #59A5A5,
+        #82D4D4
+    );
+
+    animation: spinBorder 2.5s linear infinite;
+
+    z-index: -2;
+}
+
+.map-container::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 3px;
+
+    background: #82D4D4;
+
+    border-radius: 17px;
+
+    z-index: -1;
+}
+
+
+/* =========================
+   TÍTULO DO MAPA
+========================= */
+
+.map-title {
+    margin-bottom: 20px;
+}
+
+.map-title h2 {
+    font-size: 24px;
+}
+
+.titulo-map {
+    color: #fdffff;
+}
+
+
+/* =========================
+   MAPA
+========================= */
+
+#map {
+    height: 600px;
+    width: 100%;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.FOOTERZAO {
+    width: 100%;
+
+    margin-top: 60px;
+
+    background: #60c9c9c2;
+
+    border-top: 1px solid #82D4D4;
+
+    padding: 50px 40px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 30px;
+}
+
+.footer-item h2 {
+    margin-bottom: 15px;
+
+    color: #fdffff;
+
+    font-size: 20px;
+}
+
+.footer-item p {
+    color:#1f2937cc;
+
+    line-height: 1.7;
+}
+
+.footer-item a {
+    color: #1B1B1D;
+
+    text-decoration: none;
+}
+
+.footer-item a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   ANIMAÇÃO DE SCROLL
+========================= */
+
+.scroll-anim {
+    opacity: 0;
+
+    transform: translateY(30px);
+
+    transition: all 0.45s ease-out;
+}
+
+.scroll-anim.show {
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+
+        height: auto;
+
+        padding: 20px;
+
+        gap: 10px;
+    }
+
+    .menu {
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 5px;
+
+        font-size: 18px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    #map {
+        height: 400px;
+    }
+}
