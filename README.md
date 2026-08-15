@@ -1,0 +1,1 @@
+Projeto desenvolvido como parte da disciplina de Engenharia de Software do curso de Engenharia da Computação para visualização de áreas de risco de inundação em São Luís, utilizando HTML, CSS, JavaScript e integração com API da SGB/CPRM de mapa.
