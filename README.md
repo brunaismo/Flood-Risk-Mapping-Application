@@ -1,4 +1,4 @@
-# ALERTAMA — Flood Risk Mapping Application
+# Flood Risk Mapping Application
 
 🇺🇸 English | 🇧🇷 [Português](README.pt-BR.md)
 
