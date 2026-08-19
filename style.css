@@ -1,121 +1,172 @@
+:root {
+    --primary: #167d8d;
+    --primary-dark: #125f6b;
+    --primary-light: #e8f5f6;
+
+    --background: #f4f7f8;
+    --surface: #ffffff;
+
+    --text: #17242a;
+    --text-secondary: #52656b;
+    --border: #dce6e8;
+
+    --shadow-sm: 0 2px 8px rgba(23, 36, 42, 0.06);
+    --shadow-md: 0 6px 20px rgba(23, 36, 42, 0.09);
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
+
+    font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Arial,
+        sans-serif;
 }
 
 html,
 body {
+    width: 100%;
+    min-height: 100%;
+
     margin: 0;
     padding: 0;
-    width: 100%;
+
     overflow-x: hidden;
 }
 
 body {
-    background-color: #f3e9e359;
-    color: #eeeef0;
+    background: var(--background);
+    color: var(--text);
+
+    line-height: 1.5;
 }
 
 
-/* =========================
-   HEADER
-========================= */
+/* header */
 
 header {
-    height: 70px;
     width: 100%;
+    height: 68px;
 
-    background: #42a9a9b8;
+    background: var(--surface);
 
     display: flex;
     align-items: center;
     justify-content: space-between;
 
-    padding: 0 30px;
+    padding: 0 40px;
 
-    border-bottom: 1px solid #82D4D4;
+    border-bottom: 1px solid var(--border);
+
+    position: relative;
+    z-index: 1000;
 }
 
 .logo {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 11px;
 }
 
-.logo img{
-    width: 40px;
-    height: 40px;
+.logo img {
+    width: 38px;
+    height: 38px;
+
     object-fit: contain;
 }
 
 .logo h1 {
-    font-size: 24px;
-    font-weight: bold;
-    color: #060606f8;
-    white-space: nowrap;
     margin: 0;
+
+    color: var(--text);
+
+    font-size: 21px;
+    font-weight: 700;
+
+    letter-spacing: -0.3px;
+
+    white-space: nowrap;
 }
 
 .menu {
     display: flex;
     align-items: center;
-    font-weight: bold;
-    gap: 8px;
-    font-size: 20px;
+
+    gap: 4px;
+
+    font-size: 15px;
+    font-weight: 600;
+
     flex-shrink: 0;
 }
 
 .menu a {
-    color: #feffff;
+    color: var(--text-secondary);
 
     text-decoration: none;
 
-    transition: 0.3s;
+    padding: 8px 13px;
 
-    padding: 8px 9px;
-
-    border-radius: 40px;
+    border-radius: 8px;
 
     white-space: nowrap;
+
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease;
 }
 
 .menu a:hover {
-    color: #131212;
-    background: #44bbbbc2;
+    color: var(--primary-dark);
+
+    background: var(--primary-light);
 }
 
 
-/* =========================
-   HERO
-========================= */
+/* hero */
 
 .hero {
-    padding: 40px;
+    padding: 64px 30px 42px;
+
     text-align: center;
-}
 
-.hero h1 {
-    font-size: 42px;
-    margin-bottom: 15px;
-    color: #39cbcbc2;
-}
-
-.hero p {
-    color: #1B1B1D;
-
-    max-width: 700px;
-
-    line-height: 1.6;
+    max-width: 900px;
 
     margin: 0 auto;
 }
 
+.hero h1 {
+    color: var(--primary-dark);
 
-/* =========================
-   CARDS
-========================= */
+    font-size: clamp(32px, 5vw, 46px);
+
+    font-weight: 750;
+
+    line-height: 1.15;
+
+    letter-spacing: -1px;
+
+    margin-bottom: 16px;
+}
+
+.hero p {
+    max-width: 720px;
+
+    margin: 0 auto;
+
+    color: var(--text-secondary);
+
+    font-size: 17px;
+
+    line-height: 1.7;
+}
+
+/* cards */
 
 .cards {
     display: grid;
@@ -127,7 +178,7 @@ header {
 
     gap: 20px;
 
-    padding: 0 40px 40px;
+    padding: 0 40px 20px;
 
     margin-bottom: 20px;
 }
@@ -135,215 +186,152 @@ header {
 .card {
     position: relative;
 
-    background: #82D4D4;
+    background: var(--surface);
 
-    border-radius: 18px;
+    border: 1px solid var(--border);
 
-    padding: 20px;
+    border-radius: 12px;
 
-    overflow: hidden;
+    padding: 22px;
 
-    isolation: isolate;
+    box-shadow: var(--shadow-sm);
 
-    box-shadow:
-        0 0 15px rgba(27, 27, 29, 0.12),
-        0 0 35px rgba(89, 165, 165, 0.15);
-
-    transition: 0.3s;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
 }
 
 .card:hover {
-    transform: translateY(-6px);
-
+    transform: translateY(-4px);
+    border-color: var(--primary);
     box-shadow:
-        0 0 20px rgba(27, 27, 29, 0.20),
-        0 0 50px rgba(89, 165, 165, 0.25);
+        0 8px 24px rgba(22, 125, 141, 0.16),
+        0 0 35px rgba(22, 125, 141, 0.12);
 }
 
 
-/* =========================
-   EFEITO DA BORDA DO CARD
-========================= */
+/* Remove animated decorative borders */
 
-.card::before {
-    content: "";
-
-    position: absolute;
-
-    width: 250%;
-    height: 250%;
-
-    top: -75%;
-    left: -75%;
-
-    background: conic-gradient(
-        #59A5A5,
-        #82D4D4,
-        #EAeded,
-        #59A5A5,
-        #82D4D4
-    );
-
-    animation: spinBorder 2.5s linear infinite;
-
-    z-index: -2;
-}
-
+.card::before,
 .card::after {
-    content: "";
-
-    position: absolute;
-
-    inset: 3px;
-
-    background: #82D4D4;
-
-    border-radius: 15px;
-
-    z-index: -1;
-}
-
-@keyframes spinBorder {
-
-    from {
-        transform: rotate(0deg);
-    }
-
-    to {
-        transform: rotate(360deg);
-    }
-
+    display: none;
 }
 
 
 .card h2 {
+    color: var(--text);
+
     font-size: 18px;
+
+    font-weight: 700;
+
+    line-height: 1.3;
+
     margin-bottom: 10px;
+
     text-align: center;
 }
 
 .card h2.titulo-destaque {
-    color: #fdffff;
+    color: var(--primary-dark);
 }
 
 
-/* =========================
-   MAPA
-========================= */
+/* map section*/
 
 .map-section {
-    padding: 38px 40px 40px;
-    margin-top: 80px;
-    margin-bottom: 20px;
+    padding: 30px 40px 50px;
+
+    margin-top: 35px;
 }
 
 .map-container {
     position: relative;
 
-    background: #82D4D4;
+    max-width: 1400px;
 
-    border-radius: 20px;
+    margin: 0 auto;
 
-    padding: 20px;
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    border-radius: 14px;
+
+    padding: 24px;
+
+    box-shadow: var(--shadow-md);
 
     overflow: hidden;
-
-    isolation: isolate;
-
-    box-shadow:
-        0 0 15px rgba(27, 27, 29, 0.12),
-        0 0 35px rgba(89, 165, 165, 0.15);
 }
 
 
-/* =========================
-   EFEITO DA BORDA DO MAPA
-========================= */
+/* Remove animated map border */
 
-.map-container::before {
-    content: "";
-
-    position: absolute;
-
-    width: 250%;
-    height: 250%;
-
-    top: -75%;
-    left: -75%;
-
-    background: conic-gradient(
-        #59A5A5,
-        #82D4D4,
-        #EAeded,
-        #59A5A5,
-        #82D4D4
-    );
-
-    animation: spinBorder 2.5s linear infinite;
-
-    z-index: -2;
-}
-
+.map-container::before,
 .map-container::after {
-    content: "";
-
-    position: absolute;
-
-    inset: 3px;
-
-    background: #82D4D4;
-
-    border-radius: 17px;
-
-    z-index: -1;
+    display: none;
 }
 
 
-/* =========================
-   TÍTULO DO MAPA
-========================= */
+/* map */
 
 .map-title {
-    margin-bottom: 20px;
+    margin-bottom: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
 }
 
 .map-title h2 {
-    font-size: 24px;
+    color: var(--text);
+
+    font-size: 23px;
+
+    font-weight: 700;
+
+    letter-spacing: -0.3px;
 }
 
 .titulo-map {
-    color: #fdffff;
+    color: var(--text);
 }
 
 
-/* =========================
-   MAPA
-========================= */
+/* map*/
 
 #map {
-    height: 600px;
     width: 100%;
 
-    border-radius: 15px;
+    height: 600px;
+
+    border-radius: 10px;
 
     overflow: hidden;
+
+    border: 1px solid var(--border);
+
+    box-shadow:
+        inset 0 0 0 1px rgba(255, 255, 255, 0.4);
 }
 
 
-/* =========================
-   FOOTER
-========================= */
+/* footer*/
 
 .FOOTERZAO {
     width: 100%;
 
-    margin-top: 60px;
+    margin-top: 40px;
 
-    background: #60c9c9c2;
+    background: #30a6b874;
 
-    border-top: 1px solid #82D4D4;
+    border-top: 1px solid var(--border);
 
-    padding: 50px 40px;
+    padding: 45px 40px;
 
     display: grid;
 
@@ -354,63 +342,88 @@ header {
 }
 
 .footer-item h2 {
-    margin-bottom: 15px;
+    margin-bottom: 13px;
 
-    color: #fdffff;
+    color: var(--text);
 
-    font-size: 20px;
+    font-size: 18px;
+
+    font-weight: 700;
 }
 
 .footer-item p {
-    color:#1f2937cc;
+    color: var(--text-secondary);
 
     line-height: 1.7;
+
+    font-size: 14px;
 }
 
 .footer-item a {
-    color: #1B1B1D;
+    color: var(--primary-dark);
 
     text-decoration: none;
+
+    transition: color 0.2s ease;
 }
 
 .footer-item a:hover {
+    color: var(--primary);
+
     text-decoration: underline;
 }
 
+/* animation */
 
-/* =========================
-   ANIMAÇÃO DE SCROLL
-========================= */
-
-.scroll-anim {
+.map-container {
     opacity: 0;
+    transform: translateY(80px);
 
-    transform: translateY(30px);
-
-    transition: all 0.45s ease-out;
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
 }
 
-.scroll-anim.show {
+.map-container.show {
     opacity: 1;
-
     transform: translateY(0);
 }
 
+/* responsiveness*/
 
-/* =========================
-   RESPONSIVIDADE
-========================= */
+@media (max-width: 900px) {
+
+    header {
+        padding: 0 24px;
+    }
+
+    .hero {
+        padding-top: 50px;
+    }
+
+    .map-section {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .map-container {
+        padding: 18px;
+    }
+}
+
 
 @media (max-width: 768px) {
 
     header {
-        flex-direction: column;
-
         height: auto;
 
-        padding: 20px;
+        min-height: 68px;
 
-        gap: 10px;
+        flex-direction: column;
+
+        padding: 16px 20px;
+
+        gap: 12px;
     }
 
     .menu {
@@ -418,16 +431,113 @@ header {
 
         flex-wrap: wrap;
 
-        gap: 5px;
+        gap: 3px;
 
-        font-size: 18px;
+        font-size: 14px;
+    }
+
+    .menu a {
+        padding: 7px 10px;
+    }
+
+    .hero {
+        padding: 45px 22px 30px;
     }
 
     .hero h1 {
-        font-size: 32px;
+        font-size: 34px;
+
+        letter-spacing: -0.7px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+    .card {
+        max-width: 420px;
+
+        width: 100%;
+
+        margin: 0 auto;
+    }
+
+    .map-section {
+        padding: 25px 16px 40px;
+
+        margin-top: 20px;
+    }
+
+    .map-container {
+        padding: 14px;
+
+        border-radius: 12px;
+    }
+
+    .map-title {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 8px;
+    }
+
+    .map-title h2 {
+        font-size: 20px;
     }
 
     #map {
-        height: 400px;
+        height: 420px;
+
+        border-radius: 8px;
+    }
+
+    .FOOTERZAO {
+        padding: 38px 24px;
+
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .logo h1 {
+        font-size: 18px;
+    }
+
+    .logo img {
+        width: 34px;
+        height: 34px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    #map {
+        height: 360px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
     }
 }
