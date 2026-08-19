@@ -8,12 +8,6 @@ The application was designed to provide a simple and accessible interface for ex
 
 > **Academic Project:** Developed for educational purposes and does not replace official alerts or emergency services.
 
----
-
-## Overview
-
-ALERTAMA combines a web interface with geographic data provided by SGB/CPRM. Users can interact with the map, explore mapped risk areas, and use their current location to identify their position on the map.
-
 The project focuses on:
 
 * Interactive geographic visualization
