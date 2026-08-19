@@ -32,17 +32,14 @@ html,
 body {
     width: 100%;
     min-height: 100%;
-
     margin: 0;
     padding: 0;
-
     overflow-x: hidden;
 }
 
 body {
     background: var(--background);
     color: var(--text);
-
     line-height: 1.5;
 }
 
@@ -52,17 +49,12 @@ body {
 header {
     width: 100%;
     height: 68px;
-
     background: var(--surface);
-
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     padding: 0 40px;
-
     border-bottom: 1px solid var(--border);
-
     position: relative;
     z-index: 1000;
 }
@@ -76,46 +68,33 @@ header {
 .logo img {
     width: 38px;
     height: 38px;
-
     object-fit: contain;
 }
 
 .logo h1 {
     margin: 0;
-
     color: var(--text);
-
     font-size: 21px;
     font-weight: 700;
-
     letter-spacing: -0.3px;
-
     white-space: nowrap;
 }
 
 .menu {
     display: flex;
     align-items: center;
-
     gap: 4px;
-
     font-size: 15px;
     font-weight: 600;
-
     flex-shrink: 0;
 }
 
 .menu a {
     color: var(--text-secondary);
-
     text-decoration: none;
-
     padding: 8px 13px;
-
     border-radius: 8px;
-
     white-space: nowrap;
-
     transition:
         color 0.2s ease,
         background-color 0.2s ease;
@@ -123,7 +102,6 @@ header {
 
 .menu a:hover {
     color: var(--primary-dark);
-
     background: var(--primary-light);
 }
 
@@ -132,37 +110,25 @@ header {
 
 .hero {
     padding: 64px 30px 42px;
-
     text-align: center;
-
     max-width: 900px;
-
     margin: 0 auto;
 }
 
 .hero h1 {
     color: var(--primary-dark);
-
     font-size: clamp(32px, 5vw, 46px);
-
     font-weight: 750;
-
     line-height: 1.15;
-
     letter-spacing: -1px;
-
     margin-bottom: 16px;
 }
 
 .hero p {
     max-width: 720px;
-
     margin: 0 auto;
-
     color: var(--text-secondary);
-
     font-size: 17px;
-
     line-height: 1.7;
 }
 
@@ -170,32 +136,21 @@ header {
 
 .cards {
     display: grid;
-
     grid-template-columns:
         repeat(auto-fit, minmax(240px, 300px));
-
     justify-content: center;
-
     gap: 20px;
-
     padding: 0 40px 20px;
-
     margin-bottom: 20px;
 }
 
 .card {
     position: relative;
-
     background: var(--surface);
-
     border: 1px solid var(--border);
-
     border-radius: 12px;
-
     padding: 22px;
-
     box-shadow: var(--shadow-sm);
-
     transition:
         transform 0.2s ease,
         box-shadow 0.2s ease,
@@ -221,15 +176,10 @@ header {
 
 .card h2 {
     color: var(--text);
-
     font-size: 18px;
-
     font-weight: 700;
-
     line-height: 1.3;
-
     margin-bottom: 10px;
-
     text-align: center;
 }
 
@@ -242,27 +192,18 @@ header {
 
 .map-section {
     padding: 30px 40px 50px;
-
     margin-top: 35px;
 }
 
 .map-container {
     position: relative;
-
     max-width: 1400px;
-
     margin: 0 auto;
-
     background: var(--surface);
-
     border: 1px solid var(--border);
-
     border-radius: 14px;
-
     padding: 24px;
-
     box-shadow: var(--shadow-md);
-
     overflow: hidden;
 }
 
@@ -279,7 +220,6 @@ header {
 
 .map-title {
     margin-bottom: 18px;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -289,11 +229,8 @@ header {
 
 .map-title h2 {
     color: var(--text);
-
     font-size: 23px;
-
     font-weight: 700;
-
     letter-spacing: -0.3px;
 }
 
@@ -306,15 +243,10 @@ header {
 
 #map {
     width: 100%;
-
     height: 600px;
-
     border-radius: 10px;
-
     overflow: hidden;
-
     border: 1px solid var(--border);
-
     box-shadow:
         inset 0 0 0 1px rgba(255, 255, 255, 0.4);
 }
@@ -324,52 +256,37 @@ header {
 
 .FOOTERZAO {
     width: 100%;
-
     margin-top: 40px;
-
     background: #30a6b874;
-
     border-top: 1px solid var(--border);
-
     padding: 45px 40px;
-
     display: grid;
-
     grid-template-columns:
         repeat(auto-fit, minmax(220px, 1fr));
-
     gap: 30px;
 }
 
 .footer-item h2 {
     margin-bottom: 13px;
-
     color: var(--text);
-
     font-size: 18px;
-
     font-weight: 700;
 }
 
 .footer-item p {
     color: var(--text-secondary);
-
     line-height: 1.7;
-
     font-size: 14px;
 }
 
 .footer-item a {
     color: var(--primary-dark);
-
     text-decoration: none;
-
     transition: color 0.2s ease;
 }
 
 .footer-item a:hover {
     color: var(--primary);
-
     text-decoration: underline;
 }
 
@@ -378,7 +295,6 @@ header {
 .map-container {
     opacity: 0;
     transform: translateY(80px);
-
     transition:
         opacity 0.8s ease,
         transform 0.8s ease;
@@ -416,23 +332,16 @@ header {
 
     header {
         height: auto;
-
         min-height: 68px;
-
         flex-direction: column;
-
         padding: 16px 20px;
-
         gap: 12px;
     }
 
     .menu {
         justify-content: center;
-
         flex-wrap: wrap;
-
         gap: 3px;
-
         font-size: 14px;
     }
 
@@ -446,7 +355,6 @@ header {
 
     .hero h1 {
         font-size: 34px;
-
         letter-spacing: -0.7px;
     }
 
@@ -456,36 +364,29 @@ header {
 
     .cards {
         grid-template-columns: 1fr;
-
         padding-left: 22px;
         padding-right: 22px;
     }
 
     .card {
         max-width: 420px;
-
         width: 100%;
-
         margin: 0 auto;
     }
 
     .map-section {
         padding: 25px 16px 40px;
-
         margin-top: 20px;
     }
 
     .map-container {
         padding: 14px;
-
         border-radius: 12px;
     }
 
     .map-title {
         align-items: flex-start;
-
         flex-direction: column;
-
         gap: 8px;
     }
 
@@ -495,15 +396,12 @@ header {
 
     #map {
         height: 420px;
-
         border-radius: 8px;
     }
 
     .FOOTERZAO {
         padding: 38px 24px;
-
         grid-template-columns: 1fr;
-
         gap: 25px;
     }
 }
