@@ -43,9 +43,6 @@ body {
     line-height: 1.5;
 }
 
-
-/* header */
-
 header {
     width: 100%;
     height: 68px;
@@ -84,9 +81,6 @@ header {
     background: var(--primary-light);
 }
 
-
-/* hero */
-
 .hero {
     padding: 64px 30px 42px;
     text-align: center;
@@ -110,8 +104,6 @@ header {
     font-size: 17px;
     line-height: 1.7;
 }
-
-/* cards */
 
 .cards {
     display: grid;
@@ -144,9 +136,6 @@ header {
         0 0 35px rgba(22, 125, 141, 0.12);
 }
 
-
-/* Remove animated decorative borders */
-
 .card::before,
 .card::after {
     display: none;
@@ -166,9 +155,6 @@ header {
     color: var(--primary-dark);
 }
 
-
-/* map section*/
-
 .map-section {
     padding: 30px 40px 50px;
     margin-top: 35px;
@@ -186,16 +172,10 @@ header {
     overflow: hidden;
 }
 
-
-/* Remove animated map border */
-
 .map-container::before,
 .map-container::after {
     display: none;
 }
-
-
-/* map */
 
 .map-title {
     margin-bottom: 18px;
@@ -217,9 +197,6 @@ header {
     color: var(--text);
 }
 
-
-/* map*/
-
 #map {
     width: 100%;
     height: 600px;
@@ -229,9 +206,6 @@ header {
     box-shadow:
         inset 0 0 0 1px rgba(255, 255, 255, 0.4);
 }
-
-
-/* footer*/
 
 .FOOTERZAO {
     width: 100%;
@@ -269,8 +243,6 @@ header {
     text-decoration: underline;
 }
 
-/* animation */
-
 .map-container {
     opacity: 0;
     transform: translateY(80px);
@@ -283,8 +255,6 @@ header {
     opacity: 1;
     transform: translateY(0);
 }
-
-/* responsiveness*/
 
 @media (max-width: 900px) {
 
