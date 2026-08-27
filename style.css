@@ -358,15 +358,6 @@ header {
 
 @media (max-width: 480px) {
 
-    .logo h1 {
-        font-size: 18px;
-    }
-
-    .logo img {
-        width: 34px;
-        height: 34px;
-    }
-
     .hero h1 {
         font-size: 29px;
     }
