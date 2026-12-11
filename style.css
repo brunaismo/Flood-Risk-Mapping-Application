@@ -1,18 +1,3 @@
-:root {
-    --primary: #167d8d;
-    --primary-dark: #125f6b;
-    --primary-light: #e8f5f6;
-
-    --background: #f4f7f8;
-    --surface: #ffffff;
-
-    --text: #17242a;
-    --text-secondary: #52656b;
-    --border: #dce6e8;
-
-    --shadow-sm: 0 2px 8px rgba(23, 36, 42, 0.06);
-    --shadow-md: 0 6px 20px rgba(23, 36, 42, 0.09);
-}
 
 * {
     margin: 0;
@@ -20,12 +5,12 @@
     box-sizing: border-box;
 
     font-family:
-        Inter,
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        Arial,
-        sans-serif;
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Arial,
+    sans-serif;
 }
 
 html,
@@ -38,20 +23,20 @@ body {
 }
 
 body {
-    background: var(--background);
-    color: var(--text);
+    background: #E9F1FA;
+    color: #17242a;
     line-height: 1.5;
 }
 
 header {
     width: 100%;
     height: 68px;
-    background: var(--surface);
+    background: #FFFFFF;
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 0 40px;
-    border-bottom: 1px solid var(--border);
+    border-bottom: 1px solid #dce6e8;
     position: relative;
     z-index: 1000;
 }
@@ -66,19 +51,19 @@ header {
 }
 
 .menu a {
-    color: var(--text-secondary);
+    color: #52656b;
     text-decoration: none;
     padding: 8px 13px;
     border-radius: 8px;
     white-space: nowrap;
     transition:
-        color 0.2s ease,
-        background-color 0.2s ease;
+    color 0.2s ease,
+    background-color 0.2s ease;
 }
 
 .menu a:hover {
-    color: var(--primary-dark);
-    background: var(--primary-light);
+    color: #00ABE4;
+    background: #E9F1FA;
 }
 
 .hero {
@@ -89,7 +74,7 @@ header {
 }
 
 .hero h1 {
-    color: var(--primary-dark);
+    color: #00ABE4;
     font-size: clamp(32px, 5vw, 46px);
     font-weight: 750;
     line-height: 1.15;
@@ -100,7 +85,7 @@ header {
 .hero p {
     max-width: 720px;
     margin: 0 auto;
-    color: var(--text-secondary);
+    color: #52656b;
     font-size: 17px;
     line-height: 1.7;
 }
@@ -108,7 +93,7 @@ header {
 .cards {
     display: grid;
     grid-template-columns:
-        repeat(auto-fit, minmax(240px, 300px));
+    repeat(auto-fit, minmax(240px, 300px));
     justify-content: center;
     gap: 20px;
     padding: 0 40px 20px;
@@ -117,23 +102,23 @@ header {
 
 .card {
     position: relative;
-    background: var(--surface);
-    border: 1px solid var(--border);
+    background: #FFFFFF;
+    border: 1px solid #dce6e8;
     border-radius: 12px;
     padding: 22px;
-    box-shadow: var(--shadow-sm);
+    box-shadow: 0 2px 8px rgba(23, 36, 42, 0.06);
     transition:
-        transform 0.2s ease,
-        box-shadow 0.2s ease,
-        border-color 0.2s ease;
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .card:hover {
     transform: translateY(-4px);
-    border-color: var(--primary);
+    border-color: #00ABE4;
     box-shadow:
-        0 8px 24px rgba(22, 125, 141, 0.16),
-        0 0 35px rgba(22, 125, 141, 0.12);
+    0 8px 24px rgba(0, 171, 228, 0.16),
+    0 0 35px rgba(0, 171, 228, 0.10);
 }
 
 .card::before,
@@ -141,9 +126,8 @@ header {
     display: none;
 }
 
-
 .card h2 {
-    color: var(--text);
+    color: #17242a;
     font-size: 18px;
     font-weight: 700;
     line-height: 1.3;
@@ -152,7 +136,7 @@ header {
 }
 
 .card h2.titulo-destaque {
-    color: var(--primary-dark);
+    color: #00ABE4;
 }
 
 .map-section {
@@ -164,12 +148,18 @@ header {
     position: relative;
     max-width: 1400px;
     margin: 0 auto;
-    background: var(--surface);
-    border: 1px solid var(--border);
+    background: #FFFFFF;
+    border: 1px solid #dce6e8;
     border-radius: 14px;
     padding: 24px;
-    box-shadow: var(--shadow-md);
+    box-shadow: 0 6px 20px rgba(23, 36, 42, 0.09);
     overflow: hidden;
+
+    opacity: 0;
+    transform: translateY(80px);
+    transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
 }
 
 .map-container::before,
@@ -177,83 +167,74 @@ header {
     display: none;
 }
 
+.map-container.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 .map-title {
     margin-bottom: 18px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     gap: 20px;
 }
 
 .map-title h2 {
-    color: var(--text);
+    color: #17242a;
     font-size: 23px;
     font-weight: 700;
     letter-spacing: -0.3px;
 }
 
 .titulo-map {
-    color: var(--text);
+    color: #17242a;
 }
 
 #map {
-    width: 100%;
-    height: 600px;
-    border-radius: 10px;
-    overflow: hidden;
-    border: 1px solid var(--border);
-    box-shadow:
-        inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+width: 100%;
+height: 600px;
+border-radius: 10px;
+overflow: hidden;
+border: 1px solid #dce6e8;
+box-shadow:
+inset 0 0 0 1px rgba(255, 255, 255, 0.4);
 }
 
 .FOOTERZAO {
     width: 100%;
     margin-top: 40px;
-    background: #30a6b874;
-    border-top: 1px solid var(--border);
+    background: #00ABE4;
+    border-top: 1px solid #dce6e8;
     padding: 45px 40px;
     display: grid;
     grid-template-columns:
-        repeat(auto-fit, minmax(220px, 1fr));
+    repeat(auto-fit, minmax(220px, 1fr));
     gap: 30px;
 }
 
 .footer-item h2 {
     margin-bottom: 13px;
-    color: var(--text);
+    color: #FFFFFF;
     font-size: 18px;
     font-weight: 700;
 }
 
 .footer-item p {
-    color: var(--text-secondary);
+    color: #FFFFFF;
     line-height: 1.7;
     font-size: 14px;
 }
 
 .footer-item a {
-    color: var(--primary-dark);
+    color: #FFFFFF;
     text-decoration: none;
     transition: color 0.2s ease;
 }
 
 .footer-item a:hover {
-    color: var(--primary);
+    color: #E9F1FA;
     text-decoration: underline;
-}
-
-.map-container {
-    opacity: 0;
-    transform: translateY(80px);
-    transition:
-        opacity 0.8s ease,
-        transform 0.8s ease;
-}
-
-.map-container.show {
-    opacity: 1;
-    transform: translateY(0);
 }
 
 @media (max-width: 900px) {
@@ -275,7 +256,6 @@ header {
         padding: 18px;
     }
 }
-
 
 @media (max-width: 768px) {
 
@@ -344,8 +324,8 @@ header {
     }
 
     #map {
-        height: 420px;
-        border-radius: 8px;
+    height: 420px;
+    border-radius: 8px;
     }
 
     .FOOTERZAO {
@@ -355,7 +335,6 @@ header {
     }
 }
 
-
 @media (max-width: 480px) {
 
     .hero h1 {
@@ -363,9 +342,11 @@ header {
     }
 
     #map {
-        height: 360px;
+    height: 360px;
     }
 }
+
+/* ACESSIBILIDADE */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -373,9 +354,9 @@ header {
     *::before,
     *::after {
         scroll-behavior: auto !important;
-
         transition-duration: 0.01ms !important;
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
     }
 }
+
